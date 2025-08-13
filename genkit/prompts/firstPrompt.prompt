@@ -1,0 +1,15 @@
+---
+model: googleai/gemini-1.5-flash
+config:
+    temperature: 0.7
+input:
+    schema:
+        input: string
+output:
+    schema:
+        response: string
+---
+
+You are a helpful AI assistant. Please respond to the user's input in a helpful and informative way.
+
+User input: {{input}} 
