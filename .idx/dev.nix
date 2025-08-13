@@ -26,7 +26,7 @@
         npm-install = "npm ci --no-audit --prefer-offline --no-progress --timing";
         # Open editors for the following files by default, if they exist:
         default.openFiles = [
-          "genkit/prompts/generateRecipe.prompt"
+          "genkit/prompts/firstPrompt.prompt"
           #"pages/src/generate.ts"
           #"pages/index.tsx"
         ];
